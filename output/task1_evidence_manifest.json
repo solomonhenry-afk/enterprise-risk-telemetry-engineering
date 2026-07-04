@@ -1,0 +1,160 @@
+{
+  "manifest_name": "Task 1 Enterprise Risk Telemetry Engineering Evidence Manifest",
+  "generated_at": "2026-07-04T21:41:48.102364+00:00",
+  "project": "Domain 4 \u2014 Enterprise GRC Intelligence, Risk Analytics & Cyber Resilience Engineering",
+  "task": "Task 1 \u2014 Enterprise Risk Telemetry Engineering",
+  "evidence_records": [
+    {
+      "evidence_id": "T1-EVID-001",
+      "artifact_path": "output/kali_normalized_risk_events.json",
+      "artifact_type": "generated_governance_output",
+      "file_name": "kali_normalized_risk_events.json",
+      "file_size_bytes": 42462,
+      "sha256": "2ef1a67eeab81812a38d5a5eb2a0bb05ebf995a5229096862e0cf0d0698cdb5d",
+      "collection_timestamp": "2026-07-04T21:41:48.093248+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-002",
+      "artifact_path": "output/kali_schema_validation_report.json",
+      "artifact_type": "generated_governance_output",
+      "file_name": "kali_schema_validation_report.json",
+      "file_size_bytes": 2092,
+      "sha256": "f7d0b4ae7e4e44ac8fc02d9960a788fa86d7a54e515903888947c1c41c0e76ba",
+      "collection_timestamp": "2026-07-04T21:41:48.099904+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-003",
+      "artifact_path": "output/kali_enriched_risk_events.json",
+      "artifact_type": "generated_governance_output",
+      "file_name": "kali_enriched_risk_events.json",
+      "file_size_bytes": 69769,
+      "sha256": "cd9fc9c4f8d3be26bf65a3aa3160d993ecc0a218437f0220563665d2bc343775",
+      "collection_timestamp": "2026-07-04T21:41:48.100303+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-004",
+      "artifact_path": "output/kali_enrichment_report.json",
+      "artifact_type": "generated_governance_output",
+      "file_name": "kali_enrichment_report.json",
+      "file_size_bytes": 689,
+      "sha256": "740a60f0316aa040ba651fb6027e4308854c011e59be60286d72e169e695440f",
+      "collection_timestamp": "2026-07-04T21:41:48.100425+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-005",
+      "artifact_path": "output/kali_framework_coverage_summary.json",
+      "artifact_type": "generated_governance_output",
+      "file_name": "kali_framework_coverage_summary.json",
+      "file_size_bytes": 668,
+      "sha256": "1a7565e3a71929c5edff033fba03ef97a83a2cfc36f7c1788e46f1d4c8d762de",
+      "collection_timestamp": "2026-07-04T21:41:48.100514+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-006",
+      "artifact_path": "output/enterprise_risk_register.csv",
+      "artifact_type": "generated_governance_output",
+      "file_name": "enterprise_risk_register.csv",
+      "file_size_bytes": 5361,
+      "sha256": "e667f05968a544f1aa609f6f20f6b9699dbebd65253c7854c48eb75ce88e83d2",
+      "collection_timestamp": "2026-07-04T21:41:48.100609+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-007",
+      "artifact_path": "output/evidence_register.csv",
+      "artifact_type": "generated_governance_output",
+      "file_name": "evidence_register.csv",
+      "file_size_bytes": 4108,
+      "sha256": "79573c6207a85cde08f0645bf4e63b0549314f96d03d0ea26907d33b612ad4a5",
+      "collection_timestamp": "2026-07-04T21:41:48.100707+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-008",
+      "artifact_path": "output/control_status_summary.json",
+      "artifact_type": "generated_governance_output",
+      "file_name": "control_status_summary.json",
+      "file_size_bytes": 1261,
+      "sha256": "8f109b11e2e3c6b9f1d6c4a890b95b3f10f2e0ffde17a376e974f5572193a62f",
+      "collection_timestamp": "2026-07-04T21:41:48.100785+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-009",
+      "artifact_path": "output/governance_output_report.json",
+      "artifact_type": "generated_governance_output",
+      "file_name": "governance_output_report.json",
+      "file_size_bytes": 1627,
+      "sha256": "d8e2b30b8b19f3d60f6d59a0e5759971c4dedf45a16471f5fe744212d245b4d0",
+      "collection_timestamp": "2026-07-04T21:41:48.100855+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-010",
+      "artifact_path": "output/TASK-1-EXECUTIVE-GOVERNANCE-SUMMARY.md",
+      "artifact_type": "generated_governance_output",
+      "file_name": "TASK-1-EXECUTIVE-GOVERNANCE-SUMMARY.md",
+      "file_size_bytes": 1346,
+      "sha256": "3b2b9601c15abd2cee4b8ee013d54ab32cc88ee0be3ad69cd5bb3ae8692d2269",
+      "collection_timestamp": "2026-07-04T21:41:48.100916+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-011",
+      "artifact_path": "docs/PHASE-D-ENRICHMENT.md",
+      "artifact_type": "engineering_documentation",
+      "file_name": "PHASE-D-ENRICHMENT.md",
+      "file_size_bytes": 1215,
+      "sha256": "69fc8e26f097f7653475d1c17a11554f30c5a59b93e8fc7f4ebd6fcc4ba2c4f1",
+      "collection_timestamp": "2026-07-04T21:41:48.101689+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    },
+    {
+      "evidence_id": "T1-EVID-012",
+      "artifact_path": "docs/PHASE-E-RISK-SCORING-EVIDENCE-GOVERNANCE-OUTPUTS.md",
+      "artifact_type": "engineering_documentation",
+      "file_name": "PHASE-E-RISK-SCORING-EVIDENCE-GOVERNANCE-OUTPUTS.md",
+      "file_size_bytes": 2052,
+      "sha256": "89d0e16a4f0249fdc8f46f67e70b48611890820d110d9d89b1e1c48272018735",
+      "collection_timestamp": "2026-07-04T21:41:48.102345+00:00",
+      "collection_method": "Task 1 automated evidence manifest generation",
+      "integrity_status": "verified",
+      "retention_classification": "portfolio_evidence"
+    }
+  ],
+  "artifact_count": 12,
+  "missing_artifacts": [
+    "data/raw/kali_auth.log",
+    "docs/PHASE-A-SOURCE-INVENTORY.md",
+    "docs/PHASE-B-TELEMETRY-COLLECTION.md",
+    "docs/PHASE-C-NORMALIZATION-SCHEMA-VALIDATION.md"
+  ],
+  "manifest_status": "partial"
+}

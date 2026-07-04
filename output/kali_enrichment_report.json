@@ -1,0 +1,10 @@
+{
+  "phase": "Task 1 Phase D",
+  "input_events": 18,
+  "enriched_events": 18,
+  "complete_enrichment": 13,
+  "partial_enrichment": 5,
+  "reference_file": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/data/reference/enrichment_reference.json",
+  "output_file": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/output/kali_enriched_risk_events.json",
+  "status": "completed"
+}

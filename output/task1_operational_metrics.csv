@@ -1,0 +1,21 @@
+metric,value
+Normalized events,18
+Enriched events,18
+Telemetry enrichment coverage (%),100.0
+Complete enrichment (%),72.2
+Total risk records,18
+High or critical inherent risks,0
+Critical inherent risks,0
+High residual risks,0
+Average inherent risk score,8.0
+Average residual risk score,2.0
+Risk reduction (%),75.0
+Controls observed,1
+Average control effectiveness (%),75.0
+MITRE techniques observed,2
+Evidence register records,18
+Evidence artifacts hashed,12
+Missing evidence artifacts,4
+Data quality score (%),66.7
+Average event confidence (%),87.5
+Average enrichment confidence (%),90.75

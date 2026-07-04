@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-07-04T10:30:00Z",
+    "source_system": "suricata",
+    "event_type": "detection",
+    "signature": "SURICATA ICMPv4 unknown code",
+    "category": "Decode Events",
+    "severity": "low",
+    "src_ip": "192.168.56.101",
+    "dest_ip": "192.168.56.1",
+    "asset_id": "PFSENSE-FW",
+    "asset_name": "PFSENSE-FW.lab.local",
+    "asset_type": "firewall",
+    "asset_criticality": "high",
+    "network_zone": "security",
+    "evidence_reference": "Domain 3 Task 9/pipeline.py output and Splunk indexed-event screenshots",
+    "evidence_id": "EV-DET-002"
+  },
+  {
+    "timestamp": "2026-07-04T11:00:00Z",
+    "source_system": "active_directory",
+    "event_type": "control_validation",
+    "validation_name": "Domain Admins membership review",
+    "account": "LAB\\Administrator",
+    "identity_type": "domain_admin",
+    "privilege_tier": "tier_zero",
+    "asset_id": "WIN-IFT0OS1BH7T",
+    "asset_name": "WIN-IFT0OS1BH7T.lab.local",
+    "asset_type": "domain_controller",
+    "asset_criticality": "critical",
+    "network_zone": "management",
+    "control_id": "LT-IAM-001",
+    "evidence_reference": "Domain 3 Task 10/Domain Admins membership screenshots",
+    "evidence_id": "EV-IAM-001"
+  },
+  {
+    "timestamp": "2026-07-04T11:15:00Z",
+    "source_system": "pfsense",
+    "event_type": "control_validation",
+    "validation_name": "Inter-VLAN default-deny enforcement",
+    "asset_id": "PFSENSE-FW",
+    "asset_name": "PFSENSE-FW.lab.local",
+    "asset_type": "firewall",
+    "asset_criticality": "high",
+    "network_zone": "security",
+    "control_id": "LT-NET-002",
+    "evidence_reference": "Domain 3 Task 2/firewall rule screenshots and segmentation test results",
+    "evidence_id": "EV-NET-002"
+  }
+]

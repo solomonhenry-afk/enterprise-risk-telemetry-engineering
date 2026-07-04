@@ -1,0 +1,59 @@
+{
+  "LT-IAM-004": {
+    "events_observed": 18,
+    "highest_inherent_risk": 8,
+    "highest_residual_risk": 2.0,
+    "risk_ratings": {
+      "low": 18
+    },
+    "evidence_ids": [
+      "EV-KALI-AUTH-0001",
+      "EV-KALI-AUTH-0002",
+      "EV-KALI-AUTH-0003",
+      "EV-KALI-AUTH-0004",
+      "EV-KALI-AUTH-0005",
+      "EV-KALI-AUTH-0006",
+      "EV-KALI-AUTH-0007",
+      "EV-KALI-AUTH-0008",
+      "EV-KALI-AUTH-0009",
+      "EV-KALI-AUTH-0010",
+      "EV-KALI-AUTH-0011",
+      "EV-KALI-AUTH-0012",
+      "EV-KALI-AUTH-0013",
+      "EV-KALI-AUTH-0014",
+      "EV-KALI-AUTH-0015",
+      "EV-KALI-AUTH-0016",
+      "EV-KALI-AUTH-0017",
+      "EV-KALI-AUTH-0018"
+    ],
+    "frameworks": {
+      "nist_csf_2_0": [
+        "DE.CM-03",
+        "PR.AA-05",
+        "PR.PS-01"
+      ],
+      "iso_27001_2022": [
+        "A.5.18",
+        "A.8.15",
+        "A.8.2"
+      ],
+      "cis_controls_v8": [
+        "5",
+        "6",
+        "8"
+      ],
+      "soc_2": [
+        "CC6.2",
+        "CC6.3",
+        "CC7.2"
+      ],
+      "pci_dss_v4": [
+        "10.2",
+        "7.2",
+        "7.3"
+      ]
+    },
+    "control_objective": "Ensure privileged command execution is authorized, logged, and reviewable.",
+    "control_status": "operating_with_monitoring"
+  }
+}

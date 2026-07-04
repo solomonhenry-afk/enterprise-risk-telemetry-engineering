@@ -1,0 +1,20 @@
+{
+  "report_name": "Task 1 Governance Output Report",
+  "generated_at": "2026-07-04T21:30:02.669754+00:00",
+  "source_dataset": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/output/kali_enriched_risk_events.json",
+  "metrics": {
+    "total_risk_events": 18,
+    "total_evidence_records": 18,
+    "controls_observed": 1,
+    "average_inherent_risk_score": 8.0,
+    "average_residual_risk_score": 2.0,
+    "high_or_critical_inherent_risks": 0
+  },
+  "output_artifacts": {
+    "risk_register": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/output/enterprise_risk_register.csv",
+    "evidence_register": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/output/evidence_register.csv",
+    "control_status_summary": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/output/control_status_summary.json"
+  },
+  "governance_statement": "This output converts live infrastructure telemetry into traceable risk, evidence, and control-status records for continuous governance review.",
+  "status": "completed"
+}

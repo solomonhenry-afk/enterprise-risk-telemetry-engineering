@@ -1,0 +1,100 @@
+{
+  "validation_scope": "Domain 4 canonical risk-event schema",
+  "input_file": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/output/kali_normalized_risk_events.json",
+  "total_events": 18,
+  "valid_events": 18,
+  "invalid_events": 0,
+  "validation_results": [
+    {
+      "event_id": "KALI-RISK-000001",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000002",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000003",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000004",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000005",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000006",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000007",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000008",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000009",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000010",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000011",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000012",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000013",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000014",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000015",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000016",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000017",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "event_id": "KALI-RISK-000018",
+      "valid": true,
+      "errors": []
+    }
+  ],
+  "overall_status": "passed"
+}

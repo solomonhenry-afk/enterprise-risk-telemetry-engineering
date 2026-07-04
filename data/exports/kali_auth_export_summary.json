@@ -1,0 +1,12 @@
+{
+  "source_system": "kali_linux",
+  "telemetry_type": "authentication_and_privileged_activity",
+  "total_events": 18,
+  "event_type_counts": {
+    "su_session": 9,
+    "sudo_command": 9
+  },
+  "top_source_ips": {},
+  "evidence_reference": "/home/solomon_henry/Lighthouse-Technology/ENTERPRISE-SECURITY-EVOLUTION/DOMAIN-4-Enterprise-GRC-Intelligence-Risk-Analytics-Cyber-Resilience-Engineering/tasks/Task-1-Enterprise-Risk-Telemetry-Engineering/data/raw/kali_auth_events.jsonl",
+  "collection_status": "completed"
+}

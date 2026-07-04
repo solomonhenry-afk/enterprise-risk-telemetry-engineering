@@ -1,0 +1,187 @@
+{
+  "report_name": "Task 1 Data Quality Report",
+  "generated_at": "2026-07-04T21:44:41.705882+00:00",
+  "status": "requires_review",
+  "quality_score_percent": 66.7,
+  "summary": {
+    "normalized_events": 18,
+    "enriched_events": 18,
+    "risk_register_rows": 18,
+    "evidence_register_rows": 18,
+    "evidence_manifest_records": 12
+  },
+  "quality_checks": {
+    "required_files_present": true,
+    "normalized_event_ids_unique": true,
+    "enriched_event_ids_unique": true,
+    "normalized_required_fields_complete": false,
+    "enriched_required_fields_complete": false,
+    "normalized_to_enriched_lineage_complete": true,
+    "enriched_to_risk_register_lineage_complete": true,
+    "risk_register_to_evidence_register_lineage_complete": true,
+    "evidence_manifest_complete": false
+  },
+  "exceptions": {
+    "missing_files": [],
+    "normalized_missing_fields": [
+      {
+        "event_id": "KALI-RISK-000001",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000002",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000003",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000004",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000005",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000006",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000007",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000008",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000009",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000010",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000011",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000012",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000013",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000014",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000015",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000016",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000017",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000018",
+        "missing_field": "event_timestamp"
+      }
+    ],
+    "enriched_missing_fields": [
+      {
+        "event_id": "KALI-RISK-000001",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000002",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000003",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000004",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000005",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000006",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000007",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000008",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000009",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000010",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000011",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000012",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000013",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000014",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000015",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000016",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000017",
+        "missing_field": "event_timestamp"
+      },
+      {
+        "event_id": "KALI-RISK-000018",
+        "missing_field": "event_timestamp"
+      }
+    ],
+    "lineage_gaps": {
+      "normalized_not_enriched": [],
+      "enriched_not_in_risk_register": [],
+      "risk_register_not_in_evidence_register": []
+    },
+    "manifest_missing_artifacts": [
+      "data/raw/kali_auth.log",
+      "docs/PHASE-A-SOURCE-INVENTORY.md",
+      "docs/PHASE-B-TELEMETRY-COLLECTION.md",
+      "docs/PHASE-C-NORMALIZATION-SCHEMA-VALIDATION.md"
+    ]
+  },
+  "quality_control_statement": "Data-quality controls validate completeness, uniqueness, traceability, lineage, and evidence-manifest integrity across the Task 1 telemetry-to-governance pipeline."
+}

@@ -1,0 +1,159 @@
+[
+  {
+    "event_id": "RISK-2026-000001",
+    "timestamp": "2026-07-04T10:30:00Z",
+    "source_system": "suricata",
+    "event_type": "detection",
+    "asset": {
+      "asset_id": "PFSENSE-FW",
+      "asset_name": "PFSENSE-FW.lab.local",
+      "asset_type": "firewall",
+      "asset_criticality": "high",
+      "network_zone": "security"
+    },
+    "identity": {},
+    "detection": {
+      "signature": "SURICATA ICMPv4 unknown code",
+      "category": "Decode Events",
+      "severity": "low",
+      "mitre_attack": {
+        "tactic": "Unknown",
+        "technique": "Unknown",
+        "technique_id": "Unknown"
+      }
+    },
+    "governance": {
+      "control_id": "LT-DET-002",
+      "framework_mappings": {
+        "nist_csf": [],
+        "iso_27001": [],
+        "cis_controls": [],
+        "soc_2": [],
+        "pci_dss": []
+      },
+      "control_status": "validated"
+    },
+    "risk": {
+      "risk_category": "detection",
+      "likelihood_score": 2,
+      "impact_score": 2,
+      "inherent_risk_score": 4,
+      "control_effectiveness_percent": 85,
+      "confidence_percent": 90,
+      "residual_risk_score": 0.6,
+      "residual_risk_rating": "low",
+      "remediation_urgency": "low",
+      "risk_rationale": "Normalized telemetry event correlated to a Lighthouse Technology control."
+    },
+    "evidence": {
+      "evidence_id": "EV-DET-002",
+      "evidence_type": "script_output",
+      "evidence_reference": "Domain 3 Task 9/pipeline.py output and Splunk indexed-event screenshots",
+      "collection_date": "2026-07-04",
+      "validator": "Bassey Solomon Henry",
+      "integrity_notes": "Generated from a controlled Task 1 telemetry normalization workflow."
+    },
+    "status": "validated",
+    "notes": "Source event normalized from suricata."
+  },
+  {
+    "event_id": "RISK-2026-000002",
+    "timestamp": "2026-07-04T11:00:00Z",
+    "source_system": "active_directory",
+    "event_type": "control_validation",
+    "asset": {
+      "asset_id": "WIN-IFT0OS1BH7T",
+      "asset_name": "WIN-IFT0OS1BH7T.lab.local",
+      "asset_type": "domain_controller",
+      "asset_criticality": "critical",
+      "network_zone": "management"
+    },
+    "identity": {
+      "user_or_account": "LAB\\Administrator",
+      "identity_type": "domain_admin",
+      "privilege_tier": "tier_zero"
+    },
+    "detection": {},
+    "governance": {
+      "control_id": "LT-IAM-001",
+      "framework_mappings": {
+        "nist_csf": [],
+        "iso_27001": [],
+        "cis_controls": [],
+        "soc_2": [],
+        "pci_dss": []
+      },
+      "control_status": "validated"
+    },
+    "risk": {
+      "risk_category": "compliance",
+      "likelihood_score": 2,
+      "impact_score": 5,
+      "inherent_risk_score": 10,
+      "control_effectiveness_percent": 80,
+      "confidence_percent": 85,
+      "residual_risk_score": 2.0,
+      "residual_risk_rating": "low",
+      "remediation_urgency": "medium",
+      "risk_rationale": "Domain Admins membership review"
+    },
+    "evidence": {
+      "evidence_id": "EV-IAM-001",
+      "evidence_type": "script_output",
+      "evidence_reference": "Domain 3 Task 10/Domain Admins membership screenshots",
+      "collection_date": "2026-07-04",
+      "validator": "Bassey Solomon Henry",
+      "integrity_notes": "Generated from a controlled Task 1 telemetry normalization workflow."
+    },
+    "status": "validated",
+    "notes": "Source event normalized from active_directory."
+  },
+  {
+    "event_id": "RISK-2026-000003",
+    "timestamp": "2026-07-04T11:15:00Z",
+    "source_system": "pfsense",
+    "event_type": "control_validation",
+    "asset": {
+      "asset_id": "PFSENSE-FW",
+      "asset_name": "PFSENSE-FW.lab.local",
+      "asset_type": "firewall",
+      "asset_criticality": "high",
+      "network_zone": "security"
+    },
+    "identity": {},
+    "detection": {},
+    "governance": {
+      "control_id": "LT-NET-002",
+      "framework_mappings": {
+        "nist_csf": [],
+        "iso_27001": [],
+        "cis_controls": [],
+        "soc_2": [],
+        "pci_dss": []
+      },
+      "control_status": "validated"
+    },
+    "risk": {
+      "risk_category": "compliance",
+      "likelihood_score": 2,
+      "impact_score": 4,
+      "inherent_risk_score": 8,
+      "control_effectiveness_percent": 75,
+      "confidence_percent": 85,
+      "residual_risk_score": 2.0,
+      "residual_risk_rating": "low",
+      "remediation_urgency": "low",
+      "risk_rationale": "Inter-VLAN default-deny enforcement"
+    },
+    "evidence": {
+      "evidence_id": "EV-NET-002",
+      "evidence_type": "script_output",
+      "evidence_reference": "Domain 3 Task 2/firewall rule screenshots and segmentation test results",
+      "collection_date": "2026-07-04",
+      "validator": "Bassey Solomon Henry",
+      "integrity_notes": "Generated from a controlled Task 1 telemetry normalization workflow."
+    },
+    "status": "validated",
+    "notes": "Source event normalized from pfsense."
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "assets": {
+    "KALI-LINUX": {
+      "asset_owner": "Security Engineering",
+      "business_service": "Lighthouse Security Engineering Lab",
+      "data_classification": "internal",
+      "asset_criticality": "medium",
+      "network_zone": "security",
+      "internet_exposed": false,
+      "management_status": "managed",
+      "asset_risk_notes": "Security workstation used for authorized assessment, automation, and evidence generation."
+    }
+  },
+  "identity_profiles": {
+    "root": {
+      "identity_type": "local_privileged_account",
+      "privilege_tier": "tier_0_local",
+      "account_owner": "Security Engineering",
+      "account_risk_level": "high",
+      "review_requirement": "Privileged activity requires evidence retention and periodic review."
+    },
+    "solomon_henry": {
+      "identity_type": "local_administrative_account",
+      "privilege_tier": "tier_1_local",
+      "account_owner": "Security Engineering",
+      "account_risk_level": "medium",
+      "review_requirement": "Administrative activity requires logging and periodic review."
+    },
+    "unknown": {
+      "identity_type": "unresolved",
+      "privilege_tier": "unknown",
+      "account_owner": "unassigned",
+      "account_risk_level": "medium",
+      "review_requirement": "Identity must be resolved before final governance disposition."
+    }
+  },
+  "event_enrichment": {
+    "ssh_success": {
+      "mitre_attack": {
+        "tactic": "Initial Access",
+        "technique": "Valid Accounts",
+        "technique_id": "T1078",
+        "sub_technique": "Valid Accounts: Local Accounts",
+        "sub_technique_id": "T1078.003"
+      },
+      "framework_controls": {
+        "nist_csf_2_0": ["PR.AA-01", "PR.AA-03", "DE.CM-03"],
+        "iso_27001_2022": ["A.5.15", "A.5.16", "A.5.18", "A.8.15"],
+        "cis_controls_v8": ["5", "6", "8"],
+        "soc_2": ["CC6.1", "CC6.2", "CC7.2"],
+        "pci_dss_v4": ["7.2", "8.2", "10.2"]
+      },
+      "control_objective": "Ensure authenticated remote access is authorized, attributable, and logged."
+    },
+    "ssh_failure": {
+      "mitre_attack": {
+        "tactic": "Credential Access",
+        "technique": "Brute Force",
+        "technique_id": "T1110",
+        "sub_technique": "Password Guessing",
+        "sub_technique_id": "T1110.001"
+      },
+      "framework_controls": {
+        "nist_csf_2_0": ["PR.AA-01", "DE.CM-03", "DE.AE-02"],
+        "iso_27001_2022": ["A.5.15", "A.5.17", "A.8.15", "A.8.16"],
+        "cis_controls_v8": ["5", "6", "8"],
+        "soc_2": ["CC6.1", "CC6.3", "CC7.2"],
+        "pci_dss_v4": ["7.2", "8.3", "10.2"]
+      },
+      "control_objective": "Detect and investigate repeated or suspicious authentication failures."
+    },
+    "sudo_command": {
+      "mitre_attack": {
+        "tactic": "Privilege Escalation",
+        "technique": "Sudo and Sudo Caching",
+        "technique_id": "T1548.003",
+        "sub_technique": "Sudo and Sudo Caching",
+        "sub_technique_id": "T1548.003"
+      },
+      "framework_controls": {
+        "nist_csf_2_0": ["PR.AA-05", "PR.PS-01", "DE.CM-03"],
+        "iso_27001_2022": ["A.5.18", "A.8.2", "A.8.15"],
+        "cis_controls_v8": ["5", "6", "8"],
+        "soc_2": ["CC6.2", "CC6.3", "CC7.2"],
+        "pci_dss_v4": ["7.2", "7.3", "10.2"]
+      },
+      "control_objective": "Ensure privileged command execution is authorized, logged, and reviewable."
+    },
+    "sudo_failure": {
+      "mitre_attack": {
+        "tactic": "Privilege Escalation",
+        "technique": "Abuse Elevation Control Mechanism",
+        "technique_id": "T1548",
+        "sub_technique": "Sudo and Sudo Caching",
+        "sub_technique_id": "T1548.003"
+      },
+      "framework_controls": {
+        "nist_csf_2_0": ["PR.AA-05", "DE.CM-03", "DE.AE-02"],
+        "iso_27001_2022": ["A.5.18", "A.8.15", "A.8.16"],
+        "cis_controls_v8": ["5", "6", "8"],
+        "soc_2": ["CC6.2", "CC7.2"],
+        "pci_dss_v4": ["7.2", "10.2"]
+      },
+      "control_objective": "Detect unauthorized or failed attempts to obtain elevated privileges."
+    },
+    "su_session": {
+      "mitre_attack": {
+        "tactic": "Privilege Escalation",
+        "technique": "Valid Accounts",
+        "technique_id": "T1078",
+        "sub_technique": "Valid Accounts: Local Accounts",
+        "sub_technique_id": "T1078.003"
+      },
+      "framework_controls": {
+        "nist_csf_2_0": ["PR.AA-05", "DE.CM-03"],
+        "iso_27001_2022": ["A.5.18", "A.8.15"],
+        "cis_controls_v8": ["5", "6", "8"],
+        "soc_2": ["CC6.2", "CC7.2"],
+        "pci_dss_v4": ["7.2", "10.2"]
+      },
+      "control_objective": "Maintain accountability for local account switching and elevated sessions."
+    }
+  }
+}
